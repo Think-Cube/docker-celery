@@ -1,4 +1,4 @@
-FROM python:3.14-alpine3.24@sha256:5862d971d1f0ae26b258cefa4e893556b1d3aba81bd2ff30888704ad378bab67
+FROM python:3.14-alpine3.24@sha256:648478d95d4e8bc6962522ad90027fbef3ffce2cfe17f964138dfab8f2c5b6c7
 
 LABEL org.opencontainers.image.title="celery" \
       org.opencontainers.image.description="Celery worker with the Redis transport in a non-root image" \
